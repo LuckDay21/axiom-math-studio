@@ -1,5 +1,7 @@
 # Axiom — Scientific & Graphing Math Studio
 
+> **Live Demo:** [axiom-math-studio.vercel.app](https://axiom-math-studio.vercel.app)
+
 An upgraded, portfolio-grade scientific calculator, 2D function plotter, and 64-bit programmer workspace built with **React 19**, **Tailwind CSS v4**, and a **custom zero-dependency Recursive-Descent AST Math Engine** (no `eval()` or `new Function()`).
 
 ---
