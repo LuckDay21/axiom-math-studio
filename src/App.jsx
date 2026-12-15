@@ -1,9 +1,7 @@
-import Calculator from './components/Calculator'
+import StudioShell from './components/StudioShell.jsx';
 
 function App() {
-  return (
-    <Calculator />
-  )
+  return <StudioShell />;
 }
 
-export default App
+export default App;
